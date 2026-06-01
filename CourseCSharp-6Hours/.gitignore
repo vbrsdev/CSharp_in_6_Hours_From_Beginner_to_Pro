@@ -1,0 +1,8 @@
+# Ignorar pastas de cache do Visual Studio
+.vs/
+
+# Ignorar pastas de compilação do C#
+**/[Dd]ebug/
+**/[Rr]elease/
+bin/
+obj/
