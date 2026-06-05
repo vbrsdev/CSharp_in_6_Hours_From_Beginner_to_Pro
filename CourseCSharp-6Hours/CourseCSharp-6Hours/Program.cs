@@ -4,15 +4,25 @@ using System.Text;
 
 namespace CourseCSharp_6Hours
 {
-    class ExempleTwo
+    class ExempleThree
     {
         static void Main()
         {
             int x = 10;
-            int y = 3;
-            int result = x * y;
-            Console.WriteLine("result = " + result);
-            Console.WriteLine("{0} + {1} = {2}", x,y, (x + y));
+            int y = 13;
+            
+            if(x < y)
+            {
+                Console.WriteLine("x is less than y");
+            }
+            if (x > y)
+            {
+                Console.WriteLine("x is greater than y");
+            }
+            if (x == y)
+            {
+                Console.WriteLine("x is equal to y");
+            }
         }
     }
 }
