@@ -4,25 +4,18 @@ using System.Text;
 
 namespace CourseCSharp_6Hours
 {
-    class ExempleThree
+    class ExempleDoWhile
     {
         static void Main()
         {
             int x = 10;
-            int y = 13;
-            
-            if(x < y)
+
+            do
             {
-                Console.WriteLine("x is less than y");
-            }
-            if (x > y)
-            {
-                Console.WriteLine("x is greater than y");
-            }
-            if (x == y)
-            {
-                Console.WriteLine("x is equal to y");
-            }
+                Console.WriteLine("x = " + x);
+                x--;
+            }while (x > 0);
+
         }
     }
 }
