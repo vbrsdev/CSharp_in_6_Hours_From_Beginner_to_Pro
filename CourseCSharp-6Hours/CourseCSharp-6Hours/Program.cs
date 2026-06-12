@@ -4,24 +4,29 @@ using System.Text;
 
 namespace CourseCSharp_6Hours
 {
-    class ExempleDoWhile
+    class ExempleSwitchCase
     {
         static void Main()
         {
-            int x = -10;
-            int y = -90;
+            string j = "Ten";
 
-            if (x >= 0 && y >= 0)
+            switch (j)
             {
-                Console.WriteLine("both numbers positive");
-            }
-            else if (x >= 0 || y >= 0)
-            {
-                Console.WriteLine("atleast one number is positive");
-            }
-            else
-            {
-                Console.WriteLine("both numbers are negative");
+                case "Zero":
+                    Console.WriteLine("The value is Zero");
+                    break;
+                case "One":
+                    Console.WriteLine("The value is One");
+                    break;
+                case "Two":
+                    Console.WriteLine("The value is Two");
+                    break;
+                case "Three":
+                    Console.WriteLine("The value is Three");
+                    break;
+                default:
+                    Console.WriteLine("Default");
+                    break;
             }
         }
     }
